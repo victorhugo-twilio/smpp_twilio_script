@@ -2,7 +2,7 @@
 const smpp = require('smpp');
 
 // === CONFIG ===
-const SMPP_URL = 'smpps://smpp.twilio.com:3550'; // TLS
+const SMPP_URL = 'ssmpp://smpp.twilio.com:3550'; // TLS
 const SYSTEM_ID = '';        // preencha
 const PASSWORD  = '';        // preencha
 const DEST_ADDR = '';        // E.164 ou conforme seu contrato
